@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gonbur.github.io/GonzalesBurgos_Arom/sitemap.xml
